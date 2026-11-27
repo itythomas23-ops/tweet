@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(119, 156, 190, 0.12), transparent 420px),
+        linear-gradient(135deg, #203f5d 0%, #18364f 100%);
+    }
+
+    .profile-card {
+      width: 420px;
+      overflow: hidden;
+      border-radius: 22px;
+      color: white;
+      background: rgba(188, 201, 219, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 24px 50px rgba(8, 24, 42, 0.38);
+      backdrop-filter: blur(22px);
+    }
+
+    .cover {
+      height: 150px;
+      background: linear-gradient(135deg, #55c5ec 0%, #43afe5 100%);
+    }
+
+    .profile-body {
+      position: relative;
+      min-height: 400px;
+      padding: 88px 38px 28px;
+    }
+
+    .avatar {
+      position: absolute;
+      top: -74px;
+      left: 38px;
+      width: 150px;
+      height: 150px;
+      display: grid;
+      place-items: center;
+      border: 5px solid #8d70aa;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #cb78b8, #c66aaf);
+      font-size: 54px;
+      font-weight: 700;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .follow {
+      position: absolute;
+      top: 34px;
+      right: 38px;
+      width: 106px;
+      height: 48px;
+      border: 0;
+      border-radius: 24px;
+      color: #75a6cf;
+      background: white;
+      font-size: 18px;
+    }
+
+    .profile-name {
+      margin: 8px 0 8px;
+      font-size: 30px;
+      line-height: 1.1;
+      text-shadow: 0 2px 2px rgba(0, 0, 0, 0.12);
+    }
+
+    .username {
+      margin: 0 0 22px;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 20px;
+    }
+
+    .bio {
+      min-height: 62px;
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .divider {
+      height: 1px;
+      margin: 18px 0 20px;
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+    }
+
+    .stat strong,
+    .stat span {
+      display: block;
+    }
+
+    .stat strong {
+      margin-bottom: 6px;
+      font-size: 25px;
+    }
+
+    .stat span {
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 17px;
+    }
+
+    @media (max-width: 500px) {
+      .profile-card {
+        width: calc(100% - 30px);
+      }
+
+      .profile-body {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      .avatar {
+        left: 24px;
+        width: 130px;
+        height: 130px;
+      }
+
+      .follow {
+        right: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="profile-card">
+    <div class="cover"></div>
+
+    <div class="profile-body">
+      <div class="avatar">I</div>
+      <button class="follow">Follow</button>
+
+      <h1 class="profile-name">Ity Thomas Code</h1>
+      <p class="username">@ItyThomasCodes</p>
+
+      <p class="bio">
+        Frontend developer 💻 | Building cool things<br>
+        with HTML, CSS &amp; JavaScript 🚀
+      </p>
+
+      <div class="divider"></div>
+
+      <div class="stats">
+        <div class="stat">
+          <strong>128</strong>
+          <span>Posts</span>
+        </div>
+
+        <div class="stat">
+          <strong>4.5K</strong>
+          <span>Followers</span>
+        </div>
+
+        <div class="stat">
+          <strong>310</strong>
+          <span>Following</span>
+        </div>
+      </div>
+    </div>
+  </article>
+</body>
+</html>
